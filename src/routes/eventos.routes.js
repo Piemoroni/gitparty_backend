@@ -1,0 +1,19 @@
+const express = require("express");
+
+const router = express.Router();
+
+const { 
+    cadastrar, 
+    listar, 
+    buscar, 
+    atualizar, 
+    excluir, 
+    encerrar} = require("../controllers/eventos.controller");
+
+router.post("/cadastrar", cadastrar); //TESTADO
+router.get("/listar", listar); //TESTADO
+router.get("/buscar/:id", buscar); //TESTADO
+router.put("/atualizar/:id", atualizar); //TESTATO 
+router.delete("/excluir/:id", excluir); //TESTADO
+
+module.exports = router;
